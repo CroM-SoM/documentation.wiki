@@ -28,3 +28,24 @@ tourist detection algorithm <= something on github?
 * Hannes is looking for office space?! 
 * Ahmad is setting up a twitter profile for the bot 
 * Maartje & Ahmad will add a short summary to the CroM-SoM documentation (where did the illuminati go?)
+
+# 2016-06-20
+## Report
+* Maartje and Ahmad looked at the Twitter API. Result: Easy.
+* Some short literature research, no results yet.
+* Kathrin found workspace at DataLab on Wesperstraat
+
+## Questions
+* Are tourists actually posting on Social Media while in AMS?
+* How to detect if someone is a tourist (Profile information, previous posts)
+
+## TODOs
+* Setting up Twitter profile for bot (Ahmad)
+* Doing more literature research (Pro Googling)
+* Making slides for Thursday ADS meeting, 9:30 meeting in Kathrin's office on Thursday at VU
+* Start saving tweets/instagrams from a 5km circle around Dam square, store on cromsom.nl box
+* ADS Presentation Thursday
+
+## Next Meeting
+* ADS on Thursday (June 23) (Meeting before at 9:30 in Kathrin's Office at VU)
+* Skype-Meeting (June 30, 16:30 Amsterdam Time)

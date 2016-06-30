@@ -49,3 +49,19 @@ tourist detection algorithm <= something on github?
 ## Next Meeting
 * ADS on Thursday (June 23) (Meeting before at 9:30 in Kathrin's Office at VU)
 * Skype-Meeting (June 30, 16:30 Amsterdam Time)
+
+
+# 2016-06-30
+## Report
+* Maartje: Use tracking beacons with low-energy bluetooth to track where people are actually going? Issue is that we need own application and need bluetooth all the time.
+* Ahmad: First local tweet Viz at http://cromsom.nl:8080/ - nice!
+* ADS Presentation: Related project "Buurt in zicht" Put slides into repo
+* Save tweets to persistent disk, make sure all of JSON is there (either flat files, or document store)
+
+## Ongoing
+* Ahmad: Figuring out semantics behind Twitter JSON
+* Maartje: Literature review, looking at hackathons, companies
+* Follow-up http://www.nrc.nl/handelsblad/2016/04/15/slimme-stad-of-dataslurper-1609291 Email Rutger (Kathrin)
+
+## Next Meeting
+* 2016-07-07 16:00 at CWI

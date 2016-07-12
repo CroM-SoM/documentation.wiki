@@ -81,7 +81,17 @@ tourist detection algorithm <= something on github?
 * Make some website that displays results of tourist detection (Ahmad)
 * Event scraping (Hannes)
 * Look into next step, user interest classification (Maartje)
-* Tip: use dbpedia spotlight for this https://github.com/dbpedia-spotlight/dbpedia-spotlight
+* Idea: use dbpedia spotlight for this https://github.com/dbpedia-spotlight/dbpedia-spotlight
+
+Example use of dbpedia spotlight from cromsom.nl shell:
+````
+curl http://localhost:2222/rest/annotate \
+  --data-urlencode "text=President Obama called Wednesday on Congress to extend a tax break
+  for students included in last year's economic stimulus package, arguing
+  that the policy provides more generous assistance." \
+  --data "confidence=0.35" \
+  -H "Accept: application/json"
+````
 
 ## Next Meeting
 * 2016-07-12 09:00 on Skype

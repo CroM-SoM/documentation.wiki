@@ -65,3 +65,23 @@ tourist detection algorithm <= something on github?
 
 ## Next Meeting
 * 2016-07-07 16:00 at CWI
+
+
+
+# 2016-07-07
+## Report
+* Maartje: Literature research done for now, found various related papers (to go into git repo)
+* Amsterdam Institute of Metropolitan Solutions is a possible cooperation partner
+* Ahmad: Twitter data available at `cromsom.nl:/home/ahmad/logs`
+
+## Discussion
+* Tourist detection algorithm 1.0: Check location, if set, use. Then check location of previous tweets, if majority is outside NL, tourist. Finally, look at language of previous tweets if not english or dutch.
+
+## Next Steps
+* Make some website that displays results of tourist detection (Ahmad)
+* Event scraping (Hannes)
+* Look into next step, user interest classification (Maartje)
+* Tip: use Wikipedia spotlight for this
+
+## Next Meeting
+* 2016-07-12 09:00 on Skype

@@ -91,6 +91,9 @@ curl http://localhost:2222/rest/annotate \
   that the policy provides more generous assistance." \
   --data "confidence=0.35" \
   -H "Accept: application/json"
+
+curl -L http://dbpedia.org/resource/Economic_Stimulus_Act_of_2008 -H "Accept: application/json"
+
 ````
 
 ## Next Meeting

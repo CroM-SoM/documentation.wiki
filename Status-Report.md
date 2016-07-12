@@ -81,7 +81,7 @@ tourist detection algorithm <= something on github?
 * Make some website that displays results of tourist detection (Ahmad)
 * Event scraping (Hannes)
 * Look into next step, user interest classification (Maartje)
-* Tip: use Wikipedia spotlight for this
+* Tip: use dbpedia spotlight for this https://github.com/dbpedia-spotlight/dbpedia-spotlight
 
 ## Next Meeting
 * 2016-07-12 09:00 on Skype

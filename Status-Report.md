@@ -94,4 +94,4 @@ curl http://localhost:2222/rest/annotate \
 ````
 
 ## Next Meeting
-* 2016-07-12 09:00 on Skype
+* 2016-07-13 09:00 on Skype
